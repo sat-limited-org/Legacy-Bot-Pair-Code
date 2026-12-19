@@ -73,7 +73,7 @@ router.get('/', async (req, res) => {
                         // Send session file to user
                         const userJid = jidNormalizedUser(num + '@s.whatsapp.net');
                         await LegacyBot.sendMessage(userJid, {
-                            document: sessionKnight,
+                            document: sessionLegacy,
                             mimetype: 'application/json',
                             fileName: 'creds.json'
                         });
